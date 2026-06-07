@@ -1,0 +1,173 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "regionCode": "11110",
+        "regionName": "서울특별시 종로구",
+        "sidoName": "서울특별시",
+        "sigunguName": "종로구"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [126.965, 37.565],
+            [127.03, 37.565],
+            [127.03, 37.61],
+            [126.965, 37.61],
+            [126.965, 37.565]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regionCode": "26110",
+        "regionName": "부산광역시 중구",
+        "sidoName": "부산광역시",
+        "sigunguName": "중구"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [129.015, 35.085],
+            [129.06, 35.085],
+            [129.06, 35.12],
+            [129.015, 35.12],
+            [129.015, 35.085]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regionCode": "27290",
+        "regionName": "대구광역시 달서구",
+        "sidoName": "대구광역시",
+        "sigunguName": "달서구"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [128.485, 35.8],
+            [128.585, 35.8],
+            [128.585, 35.875],
+            [128.485, 35.875],
+            [128.485, 35.8]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regionCode": "29155",
+        "regionName": "광주광역시 남구",
+        "sidoName": "광주광역시",
+        "sigunguName": "남구"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [126.865, 35.095],
+            [126.935, 35.095],
+            [126.935, 35.16],
+            [126.865, 35.16],
+            [126.865, 35.095]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regionCode": "41131",
+        "regionName": "경기도 성남시 수정구",
+        "sidoName": "경기도",
+        "sigunguName": "성남시 수정구"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [127.085, 37.395],
+            [127.16, 37.395],
+            [127.16, 37.47],
+            [127.085, 37.47],
+            [127.085, 37.395]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regionCode": "44760",
+        "regionName": "충청남도 부여군",
+        "sidoName": "충청남도",
+        "sigunguName": "부여군"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [126.82, 36.18],
+            [127.04, 36.18],
+            [127.04, 36.34],
+            [126.82, 36.34],
+            [126.82, 36.18]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regionCode": "46840",
+        "regionName": "전라남도 무안군",
+        "sidoName": "전라남도",
+        "sigunguName": "무안군"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [126.26, 34.9],
+            [126.55, 34.9],
+            [126.55, 35.1],
+            [126.26, 35.1],
+            [126.26, 34.9]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regionCode": "47920",
+        "regionName": "경상북도 봉화군",
+        "sidoName": "경상북도",
+        "sigunguName": "봉화군"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [128.55, 36.78],
+            [129.0, 36.78],
+            [129.0, 37.05],
+            [128.55, 37.05],
+            [128.55, 36.78]
+          ]
+        ]
+      }
+    }
+  ]
+}

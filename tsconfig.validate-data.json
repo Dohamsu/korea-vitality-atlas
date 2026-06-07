@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": ".tmp/validate-data",
+    "rootDir": ".",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "types": ["node"]
+  },
+  "include": [
+    "scripts/validate-data.ts",
+    "scripts/prepare-data.ts",
+    "src/entities/region/**/*.ts"
+  ]
+}

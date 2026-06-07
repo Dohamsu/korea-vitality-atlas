@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  --color-background: oklch(97% 0.018 105);
+  --color-surface: oklch(99% 0.01 104);
+  --color-ink: oklch(23% 0.032 75);
+  --color-muted: oklch(43% 0.035 79);
+  --color-line: oklch(83% 0.028 89);
+  --color-signal: oklch(42% 0.112 151);
+  --color-caution: oklch(58% 0.13 58);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--color-background);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: color-mix(in oklch, var(--color-signal) 28%, transparent);
+}

@@ -1,0 +1,42 @@
+{
+  "dataVersion": "2026-stage2-sample",
+  "sourceYear": 2025,
+  "adminCodeVersion": "sample-2025-sigungu",
+  "downloadedAt": "2026-06-07T00:00:00+09:00",
+  "datasetKind": "sample",
+  "coverage": "sample-regions",
+  "generatedBy": "scripts/prepare-data.ts contract; current file is hand-authored sample data",
+  "limitations": [
+    "Prototype sample only; not nationwide coverage.",
+    "Population and boundary values are representative development fixtures, not official statistics.",
+    "Replace with manual-download public files and rerun validate:data before release claims are expanded."
+  ],
+  "sources": [
+    {
+      "id": "sample-population",
+      "name": "Stage 2 hand-authored sample population metrics",
+      "url": "https://example.invalid/korea-vitality-atlas/sample-population",
+      "license": "Project sample data for development only",
+      "publisher": "Korea Vitality Atlas project",
+      "retrievedAt": "2026-06-07T00:00:00+09:00",
+      "accessMethod": "static-sample",
+      "usedFor": [
+        "populationTotal",
+        "populationChangeRate",
+        "agingRate",
+        "youthRate",
+        "birthRate"
+      ]
+    },
+    {
+      "id": "sample-geojson",
+      "name": "Stage 2 simplified municipal boundary samples",
+      "url": "https://example.invalid/korea-vitality-atlas/sample-geojson",
+      "license": "Project sample geometry for development only",
+      "publisher": "Korea Vitality Atlas project",
+      "retrievedAt": "2026-06-07T00:00:00+09:00",
+      "accessMethod": "static-sample",
+      "usedFor": ["regionCode", "regionName", "sidoName", "sigunguName"]
+    }
+  ]
+}
